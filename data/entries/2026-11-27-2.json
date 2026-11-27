@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-27",
+ "title": "Mastermixes for PCR & qPCR [SELEX]",
+ "body": "### 1. Master-Mix Preparation\n\nqPCR (6 plates)\n\nqPCR Plates\t\t\t\nReagents\tper well in 384\tper 384-well plate\tfor 6 plates (x440)\nNF water\t2.91 μL\t1.12 mL\t7.68 mL\n5x Phusion HF buffer\t1.25 μL\t480 μL\t3.3 mL\n10mM e dNTP\t0.25 μL\t96 μL\t660 μL\nNCAP_F 100μM\t0.025 μL\t9.6 μL\t66 μL\nNCAP_R 100μM\t0.025 μL\t9.6 μL\t66 μL\nMgCl2 (50mM)\t0.0325 μL\t12.48 μL\t85.8 μL\nHot Start Phusion DNA Pol\t0.0375 μL\t14.4 μL\t99 μL\n100x SYBR (final 1:200)\t0.06 μL\t23.04 μL\t158.4 μL\nTotal\t4.59 μL\t1.765 mL\t12.1155 mL\nTo prepare 100x SYBR Green: add 5μL 10,000x SYBR Green into 500μL DMSO, which can be found in Phusion DNA Pol kits. Avoid light. Manually load 122μL mix into each well of a 96-well plate (AB0765), then transfer 4.5μL/well into 6x 384-well plates (LightCycler 384).\n\n1.55X SELEX buffer\n\n1.55x Promega Buffer, 155μM EGTA, 1.55mM DTT, 3μM ZnSO4 (no dIdC)\n\n200 mL\n\nPromega Buffer 1.55 (10X)\t31 mL\nEGTA (0.5 M)\t62 uL\nDTT (1 M)\t310 uL\nZnSO4 (100 mM)\t6 uL\nMake up the volume to 200 mL and filter the solution. Store at 4 degrees.\nAliquot 8.5 uL of 1.55X SELEX Buffer per well of NUNC 384-well plates\n\n1X SELEX buffer\n\n1x Promega Buffer, 100μM EGTA, 1mM DTT, 3μM ZnSO4 (no dIdC)\n\n250 mL\n\nPromega Buffer 1 (10X)\t25 mL\nEGTA (0.5 M)\t50 uL\nDTT (1 M)\t250 uL\nZnSO4 (100 mM)\t7.5 uL\nMake up the volume to 250 mL and filter the solution. Store at 4 degrees.\n\n\n\n",
+ "tags": {
+  "techniques": [
+   "qPCR",
+   "SELEX"
+  ],
+  "reagents": [
+   "Phusion",
+   "SYBR",
+   "MgCl2",
+   "DTT",
+   "dNTPs"
+  ],
+  "samples": [
+   "NCAP_F",
+   "NCAP_R"
+  ],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-11-27-2",
+ "experiments": [
+  "1. Master-Mix Preparation"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-11-27T17:48:17.809Z"
+}
