@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
  "title": "Checklist for SELEX",
- "body": "### 1. Checklist Items\n\n*NOTE: Always prepare one plate extra for buffers*\n\n| Item | Quantity | Status | Volume Per Well |\n| :---- | :---- | :---- | :---- |\n| Nuc. Dilution Plates [NUNC] | 17 plates |  | 90 uL |\n| Biotin Elution Plates []| 17 plates |  | 32 uL |\n| 1X SELEX Buffer [NUNC]| 9 plates |  | 50 uL |\n| 1.55X SELEX Buffer [4ti384] | 17 plates |  | 8.5 uL |\n\n\n- Prepare SBP and NI bead plates prior to experiment on the day of each cycle\n\n- Prepare SBP-Octamer plate prior to start of the SELEX assay\n\n- Prepare diluted TF plates on the day prior to first cycle of experiments\n\n",
+ "body": "### 1. Checklist Items\n\n*NOTE: Always prepare one plate extra for buffers*\n\n| Item | Quantity | Status | Volume Per Well |\n| :---- | :---- | :---- | :---- |\n| Nuc. Dilution Plates [NUNC] | 17 plates |  | 90 uL |\n| Biotin Elution Plates []| 17 plates |  | 32 uL |\n| 1X SELEX Buffer [NUNC]| 9 plates |  | 50 uL |\n| 1.55X SELEX Buffer [4ti384] | 17 plates |  | 8.5 uL |\n\n\n- Prepare SBP and NI bead plates prior to experiment on the day of each cycle\n\n- Prepare SBP-Octamer plate prior to start of the SELEX assay\n\n- Prepare diluted TF plates on the day prior to first cycle of experiments\n\n*NOTE: Re-check the salt concentrations, volumes at each step and for consistency of protocol*\n",
  "tags": {
   "techniques": [
    "SELEX",
@@ -23,5 +23,5 @@
  ],
  "images": [],
  "tables": 1,
- "updated": "2026-11-27T17:35:32.295Z"
+ "updated": "2026-11-27T17:36:16.035Z"
 }
