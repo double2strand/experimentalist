@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-27",
+ "title": "HT-SELEX Buffer Plates",
+ "body": "### 1. HT-SELEX Buffers\n\n1.55X SELEX buffer\n\n1.55x Promega Buffer, 155μM EGTA, 1.55mM DTT, 3μM ZnSO4 (no dIdC)\n\n200 mL\n\nPromega Buffer 1.55 (10X)\t31 mL\nEGTA (0.5 M)\t62 uL\nDTT (1 M)\t310 uL\nZnSO4 (100 mM)\t6 uL\nMake up the volume to 200 mL and filter the solution. Store at 4 degrees.\nAliquot 8.5 uL of 1.55X SELEX Buffer per well of NUNC 384-well plates\n\n1X SELEX buffer\n\n1x Promega Buffer, 100μM EGTA, 1mM DTT, 3μM ZnSO4 (no dIdC)\n\n250 mL\n\nPromega Buffer 1 (10X)\t25 mL\nEGTA (0.5 M)\t50 uL\nDTT (1 M)\t250 uL\nZnSO4 (100 mM)\t7.5 uL\nMake up the volume to 250 mL and filter the solution. Store at 4 degrees.",
+ "tags": {
+  "techniques": [
+   "SELEX"
+  ],
+  "reagents": [
+   "DTT"
+  ],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-11-27-3",
+ "experiments": [
+  "1. HT-SELEX Buffers"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-11-27T18:07:52.791Z"
+}
