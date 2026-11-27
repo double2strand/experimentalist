@@ -1,7 +1,7 @@
 {
  "date": "2026-11-27",
  "title": "HT-SELEX Buffer Plates",
- "body": "### 1. HT-SELEX Buffers\n\n1.55X SELEX buffer\n\n1.55x Promega Buffer, 155μM EGTA, 1.55mM DTT, 3μM ZnSO4 (no dIdC)\n\n200 mL\n\nPromega Buffer 1.55 (10X)\t31 mL\nEGTA (0.5 M)\t62 uL\nDTT (1 M)\t310 uL\nZnSO4 (100 mM)\t6 uL\nMake up the volume to 200 mL and filter the solution. Store at 4 degrees.\nAliquot 8.5 uL of 1.55X SELEX Buffer per well of NUNC 384-well plates\n\n1X SELEX buffer\n\n1x Promega Buffer, 100μM EGTA, 1mM DTT, 3μM ZnSO4 (no dIdC)\n\n250 mL\n\nPromega Buffer 1 (10X)\t25 mL\nEGTA (0.5 M)\t50 uL\nDTT (1 M)\t250 uL\nZnSO4 (100 mM)\t7.5 uL\nMake up the volume to 250 mL and filter the solution. Store at 4 degrees.",
+ "body": "### 1. HT-SELEX Buffers\n\n**1.55X SELEX buffer**\n\n*1.55x Promega Buffer, 155μM EGTA, 1.55mM DTT, 3μM ZnSO4 (no dIdC)*\n\nTotal Volume = 200 mL\n\n| Reagent | Volume |\n| :---- | :---- |\n| Promega Buffer 1.55 (10X) | 31 mL |\n| EGTA (0.5 M) | 62 uL |\n| DTT (1 M) | 310 uL |\n| ZnSO4 (100 mM) | 6 uL |\n\nMake up the volume to 200 mL and filter the solution. Aliquot and store at -20 degrees. \n\nNOTE: Aliquot 8.5 uL of 1.55X SELEX Buffer per well of 4ti384 plate\n\n**1X SELEX buffer**\n\n*1x Promega Buffer, 100μM EGTA, 1mM DTT, 3μM ZnSO4 (no dIdC)*\n\n250 mL\n\n| Reagent | Volume |\n| :---- | :---- |\n| Promega Buffer 1 (10X) | 25 mL |\n| EGTA (0.5 M) | 50 uL |\n| DTT (1 M) | 250 uL |\n| ZnSO4 (100 mM) | 7.5 uL |\n\nMake up the volume to 250 mL and filter the solution. Aliquot and store at -20 degrees. \n\nNOTE: Aliquot 50 uL of 1X SELEX Buffer per well of NUNC plate",
  "tags": {
   "techniques": [
    "SELEX"
@@ -20,6 +20,6 @@
   "1. HT-SELEX Buffers"
  ],
  "images": [],
- "tables": 0,
- "updated": "2026-11-27T18:08:07.570Z"
+ "tables": 2,
+ "updated": "2026-11-27T18:14:00.475Z"
 }
