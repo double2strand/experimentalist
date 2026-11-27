@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-27",
+ "title": "Salt Plates",
+ "body": "### 1. Salt Plates for reconstitution\n\n*sol1 Salt solution: 2M KCl, TE, cocktail Tablet, 1mM TCEP*\n\n50 mL\n\n| Reagent | Amount |\n| :---- | :---- |\n| KCl | 7.46 g |\n| 100 mM TCEP | 0.5 mL |\n| TE Buffer (100X) | 0.5 mL |\n| EDTA-free protease inhibitor | 1 tablet |\n\nMix the buffer and filter and store.\n",
+ "tags": {
+  "techniques": [
+   "Reconstitution"
+  ],
+  "reagents": [
+   "EDTA",
+   "KCl",
+   "TE buffer"
+  ],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-11-27-4",
+ "experiments": [
+  "1. Salt Plates for reconstitution"
+ ],
+ "images": [],
+ "tables": 1,
+ "updated": "2026-11-27T18:38:57.113Z"
+}
