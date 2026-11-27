@@ -1,10 +1,11 @@
 {
  "date": "2026-11-27",
  "title": "Mastermixes for PCR & qPCR [SELEX]",
- "body": "### 1. Master-Mix Preparation\n\nqPCR (9 plates)\n\n| Reagent | Volume for 9 plates |\n|---|---:|\n| NF water | **11.52 mL** |\n| 5× Phusion HF buffer | **4.95 mL** |\n| 10 mM each dNTP | **990 µL** |\n| NCAP_F, 100 µM | **99 µL** |\n| NCAP_R, 100 µM | **99 µL** |\n| MgCl₂, 50 mM | **128.7 µL** |\n| Hot Start Phusion DNA polymerase | **148.5 µL** |\n| 100× SYBR | **237.6 µL** |\n| **Total** | **18.1728 mL** |\n\nTo prepare 100x SYBR Green: add 5μL 10,000x SYBR Green into 500μL DMSO, which can be found in Phusion DNA Pol kits. Avoid light.\n\nManually load 189 μL mix into each well of a 96-well plate (AB0765), then transfer 4.5 μL/well into 9x 384-well plates (LightCycler 384).\n\n\n\n\n",
+ "body": "### 1. Master-Mix Preparation\n\n**qPCR (9 plates)**\n\n| Reagent | Volume for 9 plates |\n|---|---:|\n| NF water | **11.52 mL** |\n| 5× Phusion HF buffer | **4.95 mL** |\n| 10 mM each dNTP | **990 µL** |\n| NCAP_F, 100 µM | **99 µL** |\n| NCAP_R, 100 µM | **99 µL** |\n| MgCl₂, 50 mM | **128.7 µL** |\n| Hot Start Phusion DNA polymerase | **148.5 µL** |\n| 100× SYBR | **237.6 µL** |\n| **Total** | **18.1728 mL** |\n\nTo prepare 100x SYBR Green: add 5μL 10,000x SYBR Green into 500μL DMSO, which can be found in Phusion DNA Pol kits. Avoid light.\n\nManually load 189 μL mix into each well of a 96-well plate (AB0765), then transfer 4.5 μL/well into 9x 384-well plates (LightCycler 384).\n\n\n**PCR1 plates (24 plates)**  \nPCR (For 8 plates) X 3\n\n| Reagents | per well in 384 | per 384-well plate | for 8 plates (x440) |\n| ----- | :---- | :---- | :---- |\n| NF water | 8.65μL | 3.323mL | 30.48mL |\n| 5x Phusion HF buffer | 3.75μL | 1.440mL | 13.2mL |\n| 10mM e dNTP | 0.75μL | 288μL | 2.64mL |\n| NCAP\\_F 100μM  | 0.075μL | 28.8μL | 264μL |\n| NCAP\\_R 100μM  | 0.075μL | 28.8μL | 264μL |\n| MgCl2 (50mM) | 0.0975μL | 37.44μL | 343μL |\n| Hot Start Phusion DNA Pol | 0.10875μL | 41.76μL | 383μL |\n| ****Total** | **13.51μL** | **5.189mL** | **47.57mL ****|\n\n",
  "tags": {
   "techniques": [
-   "qPCR"
+   "qPCR",
+   "PCR"
   ],
   "reagents": [
    "Phusion",
@@ -26,6 +27,6 @@
   "1. Master-Mix Preparation"
  ],
  "images": [],
- "tables": 1,
- "updated": "2026-11-27T18:07:21.928Z"
+ "tables": 2,
+ "updated": "2026-11-27T18:23:46.264Z"
 }
