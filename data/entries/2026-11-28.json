@@ -1,0 +1,25 @@
+{
+ "date": "2026-11-28",
+ "title": "Ligand Plate [lig147]",
+ "body": "### 1. lig147 Master Plate\n\nRequired Minimum Volume = 5 x 8 x 400 = 16000 uL\n\nRequired Minimum Amount = 5 x 20 x 8 x 400 = 320000 ng = 320 ug\n\nCurrent Volume = 17000 uL\n\nCurrent Conc. = 28 ng/uL\n\nVolume per well = 50 uL\n\nPrepare stock (20 ng/uL):\n\n50 x 400 = 20000 uL\n\n20000 x 20 = 28 x V\n\n**14286 uL + 5714 uL TE buffer**\n\n- Split to 208 uL per well of a 96-well plate\n- Use Beckman to move 50 uL per well",
+ "tags": {
+  "techniques": [],
+  "reagents": [
+   "TE buffer"
+  ],
+  "samples": [
+   "lig147"
+  ],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-11-28",
+ "experiments": [
+  "1. lig147 Master Plate"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-11-28T16:36:43.903Z"
+}
