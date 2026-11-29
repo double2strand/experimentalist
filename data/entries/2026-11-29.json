@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "title": "SELEX - Remaining Items",
- "body": "### 1. Final Checklist - SELEX\n\n- Nucleosome Dilution Buffer Plates [2]\n- PCR2 plates\n- PE Phusion MM \n- qPCR plates\n- Program Checks\n- Washer Program Checks\n- Elution Program Checks\n\n",
+ "body": "### 1. Final Checklist - SELEX\n\n- Nucleosome Dilution Buffer Plates [2]\n- PCR2 plates\n- PE Phusion MM \n- qPCR plates\n- Program Checks\n- Washer Program Checks\n- Elution Program Checks\n- 1.55X SELEX Buffer Plates [16]\n- 1X SELEX Buffer Plates [8]\n",
  "tags": {
   "techniques": [
    "qPCR",
@@ -24,5 +24,5 @@
  ],
  "images": [],
  "tables": 0,
- "updated": "2026-11-29T01:58:15.649Z"
+ "updated": "2026-11-29T15:11:46.019Z"
 }
