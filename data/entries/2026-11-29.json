@@ -1,0 +1,28 @@
+{
+ "date": "2026-11-29",
+ "title": "SELEX - Remaining Items",
+ "body": "### 1. Final Checklist - SELEX\n\n- Nucleosome Dilution Buffer Plates [2]\n- PCR2 plates\n- PE Phusion MM \n- qPCR plates\n- Program Checks\n- Washer Program Checks\n- Elution Program Checks\n\n",
+ "tags": {
+  "techniques": [
+   "qPCR",
+   "PCR",
+   "SELEX",
+   "Protein purification"
+  ],
+  "reagents": [
+   "Phusion"
+  ],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-11-29",
+ "experiments": [
+  "1. Final Checklist - SELEX"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-11-29T01:58:15.649Z"
+}
