@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "title": "Checklist for SELEX - pre-start",
- "body": "### 1. Checklist\n\n- SBP Octamer Plate\n- **1.55X SELEX Buffer Plates [16]**\n- 1X SELEX Buffer Plates [8]\n- Blocked SBP & His Beads\n- Program Check and Finalisation\n- 10X Wash Buffer\n- Wash Program check\n- Elution Cassette Check\n- TF Dilution Plates (round7 & round8)\n",
+ "body": "### 1. Checklist\n\n- SBP Octamer Plate\n- **1.55X SELEX Buffer Plates [16]**\n- 1X SELEX Buffer Plates [8]\n- Blocked SBP & His Beads\n- Program Check and Finalisation\n- 10X Wash Buffer\n- Wash Program check\n- **Elution Cassette Check**\n- TF Dilution Plates (round7 & round8)\n",
  "tags": {
   "techniques": [
    "SELEX",
@@ -23,5 +23,5 @@
  ],
  "images": [],
  "tables": 0,
- "updated": "2026-12-14T16:54:48.824Z"
+ "updated": "2026-12-14T17:56:55.091Z"
 }
