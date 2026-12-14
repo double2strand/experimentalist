@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-14",
+ "title": "Checklist for SELEX - pre-start",
+ "body": "### 1. Checklist\n\n- SBP Octamer Plate\n- 1.55X SELEX Buffer Plates [16]\n- 1X SELEX Buffer Plates [8]\n- Blocked SBP & His Beads\n- Program Check and Finalisation\n- 10X Wash Buffer\n- Wash Program check\n- Elution Cassette Check\n\n",
+ "tags": {
+  "techniques": [
+   "SELEX",
+   "Bead purification",
+   "Protein purification"
+  ],
+  "reagents": [
+   "Histone octamer"
+  ],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-12-14",
+ "experiments": [
+  "1. Checklist"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-12-14T11:19:07.923Z"
+}
