@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
  "title": "SELEX Beads & Wash Buffers",
- "body": "### 1. \n\nBead Preparation\n\nSBP: 2.5mL beads in 55mL blocking buff(salt free), dist 5 plates, 25uL/well\n\nHis: 4mL beads in 55mL blocking buff(salt free)\n\nFirst take 2.5 mL of SBP beads and separate out the storage buffer and 4 mL of HIS beads and remove the storage buffer.\n\nResuspend both beads in 20 mL of Blocking buffer and incubate at RT, 10 mins.\n\nRemove buffer and make up the volume to 55 mL for both beads.\n\nHT-SELEX wash buffer\n\n10X Wash Buffer\t\t\t\nReagents\tSTOCK\tFinal 10x:\t2 L\nTris pH 7.5\t1M\t50mM\t100 mL\nEDTA\t0.5M\t50mM\t200 mL\n10X TCAPT Buffer\n\n1.4 M KCl\t208.74 g\n50 mM NaCl\t5.844 g\n10 mM MgCl2\t20 mL\n1 mM EGTA\t4 mL\n100 mM Tris-HCl pH 8\t200 mL\nTween20\t20 mL\n100 mM ZnSO4.7H2O\t600 uL",
+ "body": "### 1. Bead Preparation\n\nSBP: 2.5mL beads in 55mL blocking buff(salt free), dist 5 plates, 25uL/well\n\nHis: 4mL beads in 55mL blocking buff(salt free)\n\nFirst take 2.5 mL of SBP beads and separate out the storage buffer and 4 mL of HIS beads and remove the storage buffer.\n\nResuspend both beads in 20 mL of Blocking buffer and incubate at RT, 10 mins.\n\nRemove buffer and make up the volume to 55 mL for both beads.\n\n### 2. HT-SELEX wash buffer\n\n10X Wash Buffer\t(2 L)\t\t\n\n\n| Reagent | Volume |\n| :---- | :---- |\n| Tris pH 7.5\t1M | 100 mL |\n| EDTA\t0.5M | 200 mL |\n\n### 3. 10X TCAPT Buffer (2 L)\n\n\n| Reagent | Volume |\n| :---- | :---- |\n| 1.4 M KCl | 208.74 g |\n| 50 mM NaCl | 5.844 g |\n| 10 mM MgCl2 | 20 mL |\n| 1 mM EGTA | 4 mL |\t\n|100 mM Tris-HCl pH 8| 200 mL |\n|Tween20| 20 mL |\n|100 mM ZnSO4.7H2O| 600 uL |\t\n\t\n\t\n\t\n\t\n\t",
  "tags": {
   "techniques": [
    "SELEX",
@@ -22,9 +22,11 @@
  },
  "id": "2026-12-14-2",
  "experiments": [
-  "1."
+  "1. Bead Preparation",
+  "2. HT-SELEX wash buffer",
+  "3. 10X TCAPT Buffer (2 L)"
  ],
  "images": [],
- "tables": 0,
- "updated": "2026-12-14T19:56:00.288Z"
+ "tables": 2,
+ "updated": "2026-12-14T19:59:32.458Z"
 }
