@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-15",
+ "title": "SELEX Checklist - Pre-Start",
+ "body": "### 1. Wash Program check\n\n- Washer on the Right has issues with Head-Up Error. This needs to be checked further.\n\n- Washer on the Left works decently. Although around wells P1/P2 there is some slow dripping between washes. Hopefully, this should not be a huge problem.\n\n*Edited Wash Programs*\n\nPost-nucleosome Recon Wash:\n\nPost TF binding Wash:",
+ "tags": {
+  "techniques": [
+   "Reconstitution"
+  ],
+  "reagents": [],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-12-15",
+ "experiments": [
+  "1. Wash Program check"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-12-15T11:45:23.922Z"
+}
