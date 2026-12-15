@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-15",
+ "title": "SELEX Checklist - Program Check",
+ "body": "### 1. Beckman Program Checks\n\nAdjust nucleosome recon program:\n\n| Time | Incubation | DB added per well | Total volume | KCl |\n|---|---:|---:|---:|---:|\n| **0 min** | 30 min | Starting mixture* | **6.6 µL** | **1,757.6 mM** |\n| **30 min** | 60 min | **2.6 µL** | **9.2 µL** | **1,260.9 mM** |\n| **90 min** | 60 min | **3.7 µL** | **12.9 µL** | **899.2 mM** |\n| **150 min** | 60 min | **5.1 µL** | **18.0 µL** | **644.4 mM** |\n| **210 min** | 60 min | **7.2 µL** | **25.2 µL** | **460.3 mM** |\n| **270 min** | 60 min | **10.1 µL** | **35.3 µL** | **328.6 mM** |\n| **330 min** | 60 min | **14.1 µL** | **49.4 µL** | **234.8 mM** |\n| **390 min** | 60 min | **19.7 µL** | **69.1 µL** | **167.9 mM** |\n| **450 min** | End | — | **69.1 µL** | **167.9 mM** |\n\n",
+ "tags": {
+  "techniques": [
+   "Reconstitution"
+  ],
+  "reagents": [
+   "KCl"
+  ],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-12-15-2",
+ "experiments": [
+  "1. Beckman Program Checks"
+ ],
+ "images": [],
+ "tables": 1,
+ "updated": "2026-12-15T13:00:43.833Z"
+}
