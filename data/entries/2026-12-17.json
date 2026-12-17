@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-17",
+ "title": "Wash Buffers - SELEX",
+ "body": "### 1. Wash Buffers\n\n1X NCAP Wash Buffer = 200 mL 10X TCAPT Buffer + 400 uL 2-ME (Make up to 2 L) [Prepare 2 bottles]\n\n0.5X NCAP Wash Buffer = 100 mL 10X TCAPT Buffer + 400 uL 2-ME (Make up to 2 L) [Prepare 2 bottles]\n\nHT-SELEX Wash Buffer\n\nFreshly prepare 1X buffer ⇒ 200 mL + 1800 mL water + 2 mL 1 M DTT. Prepare early during the day and chill the bottles at 4 degrees. [Prepare 2 bottles]\n\n",
+ "tags": {
+  "techniques": [
+   "SELEX"
+  ],
+  "reagents": [
+   "DTT"
+  ],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-12-17",
+ "experiments": [
+  "1. Wash Buffers"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-12-17T14:43:31.250Z"
+}
