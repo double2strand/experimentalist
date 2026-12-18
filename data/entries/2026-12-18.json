@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-18",
+ "title": "Round7 & Round8 - Cycle1 SELEX Notes",
+ "body": "### 1. Issues\n\n- In R7, one well was noted where some salt was stuck to the pipette tip, upon addition of DNA during the first step of recon\n\n- During wash step after the recon, it is seen that the beads in **R7 cyc1 NCAP** sample using the right Tecan washer, had an unusual distribution of beads - suggesting that the magnet on this machine may not be working too well.\n\n*NOTE: All other washes were performed on the left washer. While there is some dripping on this machine, it does not seem too problematic*\n\n- During protein addition, mixing was done for 20 uL (5X), while ideally I want to mix more. This step has now been edited to mixing 5 uL (20X)\n\n- In the qPCR step, both quadrants that have the R7_HTS_cyc1 & R8_HTS_cyc1 samples, many wells are seen to be missing values (~60 per quadrant). Currently not sure if this is an experimental error or more of a qPCR issue (latter seems more likely)\n\nNOTE: Will know what the issue is here if the Cq values are still very high for cycle 2\n\n",
+ "tags": {
+  "techniques": [
+   "qPCR",
+   "Reconstitution",
+   "Bead purification"
+  ],
+  "reagents": [],
+  "samples": [],
+  "custom": []
+ },
+ "source": {
+  "doc": "portal"
+ },
+ "id": "2026-12-18",
+ "experiments": [
+  "1. Issues"
+ ],
+ "images": [],
+ "tables": 0,
+ "updated": "2026-12-18T01:31:01.553Z"
+}
